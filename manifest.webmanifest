@@ -1,0 +1,30 @@
+{
+  "id": "./",
+  "name": "Una cosa buena",
+  "short_name": "Una cosa buena",
+  "description": "Un diario para apuntar cada día una cosa buena.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FCD2C2",
+  "theme_color": "#F7BDBA",
+  "icons": [
+    {
+      "src": "icono-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icono-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icono-mascara-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
